@@ -1,0 +1,8 @@
+fastapi
+pydantic
+psycopg2
+uvicorn
+jose
+typing
+passlib
+bcrypt
